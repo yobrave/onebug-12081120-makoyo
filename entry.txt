@@ -1,0 +1,1 @@
+Before calling any library method, open its real source and confirm the signature exists; if you cannot find it, say the call is unverified instead of inventing one.
